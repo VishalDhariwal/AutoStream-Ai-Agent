@@ -17,7 +17,7 @@ A **LangGraph-powered** Conversational AI Agent for AutoStream — a fictional S
 ## Project Structure
 
 ```
-autostream/
+AutoStream-Ai-Agent/
 ├── main.py                    # CLI entry point
 ├── requirements.txt
 ├── README.md
@@ -39,8 +39,8 @@ autostream/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/autostream-agent.git
-cd autostream-agent
+git clone https://github.com/VishalDhariwal/AutoStream-Ai-Agent.git
+cd AutoStream-Ai-Agent
 ```
 
 ### 2. Create a virtual environment
