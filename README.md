@@ -6,11 +6,11 @@ A **LangGraph-powered** Conversational AI Agent for AutoStream — a fictional S
 
 ## Features
 
-- 🧠 **Intent Detection** — Classifies every message as Greeting, Product Inquiry, or High-Intent
+- 🧠 **Intent Detection** — Classifies every message as Greeting, Product Inquiry, or High-Intent using both llm and heuristic approach
 - 📚 **RAG Pipeline** — Answers questions from a local JSON knowledge base (pricing, features, policies)
 - 🎯 **Lead Capture** — Detects purchase intent and collects Name, Email & Platform one at a time
 - 💾 **State Management** — Full conversation memory persisted in LangGraph state across all turns
-- ⚡ **LLM Backend** — Claude Haiku (fast, cost-efficient, accurate)
+- ⚡ **LLM Backend — Groq (LLaMA 3.1 8B Instant, fast & low-latency inference)
 
 ---
 
@@ -56,19 +56,18 @@ source venv/bin/activate        # Windows: venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
-### 4. Set your Anthropic API key
+### 4. Set your GROQ_API_KEY 
 
 ```bash
-export ANTHROPIC_API_KEY=sk-ant-your-key-here
+export GROQ_API_KEY= your-key-here
 ```
 
 > **Tip:** Create a `.env` file and load it with `python-dotenv` for convenience.
 
 ### 5. Run the agent
-
+#This project includes a Streamlit-based chat UI for easy interaction.
 ```bash
-cd autostream
-python main.py
+streamlit run chat_app.py
 ```
 
 ### Example conversation
@@ -163,7 +162,5 @@ This approach is stateless on the server side (Redis handles persistence) and ho
 | Deployability | WhatsApp webhook architecture described above |
 
 ---
-
-## License
-
-MIT
+## Improvements
+- Currently we are passing whole documents of data to the llm because it is small in size but as the size increases it will become time consuming and costly. So we can use vector stores for chunking and also tree indexing for accurate response.
