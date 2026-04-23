@@ -1,0 +1,76 @@
+{
+  "company": {
+    "name": "AutoStream",
+    "tagline": "Automated video editing tools for content creators",
+    "website": "https://autostream.io"
+  },
+  "pricing_plans": [
+    {
+      "name": "Basic Plan",
+      "price_monthly": 29,
+      "features": [
+        "10 videos per month",
+        "720p resolution",
+        "Basic auto-editing tools",
+        "Email support",
+        "Cloud storage: 20GB"
+      ],
+      "limitations": [
+        "No AI captions",
+        "No 4K export",
+        "No priority support"
+      ]
+    },
+    {
+      "name": "Pro Plan",
+      "price_monthly": 79,
+      "features": [
+        "Unlimited videos per month",
+        "4K resolution",
+        "AI captions",
+        "24/7 priority support",
+        "Advanced AI editing",
+        "Custom branding",
+        "Cloud storage: 500GB",
+        "Analytics dashboard"
+      ],
+      "limitations": []
+    }
+  ],
+  "policies": [
+    {
+      "topic": "Refund Policy",
+      "details": "No refunds after 7 days from the date of purchase. Refund requests within 7 days will be processed within 3-5 business days."
+    },
+    {
+      "topic": "Support Policy",
+      "details": "24/7 support is available exclusively on the Pro plan. Basic plan users receive email support with a 24-48 hour response time."
+    },
+    {
+      "topic": "Cancellation Policy",
+      "details": "You can cancel your subscription at any time. Access continues until the end of the billing period."
+    },
+    {
+      "topic": "Free Trial",
+      "details": "A 7-day free trial is available for the Pro plan. No credit card required to start the trial."
+    }
+  ],
+  "faq": [
+    {
+      "question": "What video formats are supported?",
+      "answer": "AutoStream supports MP4, MOV, AVI, MKV, and WebM formats for both input and output."
+    },
+    {
+      "question": "Can I upgrade or downgrade my plan?",
+      "answer": "Yes, you can change your plan at any time. Upgrades take effect immediately; downgrades apply at the next billing cycle."
+    },
+    {
+      "question": "Is AutoStream good for YouTube creators?",
+      "answer": "Absolutely! AutoStream is designed with YouTube creators in mind. The Pro plan includes 4K export, AI captions for accessibility, and unlimited videos — perfect for consistent content publishing."
+    },
+    {
+      "question": "Does AutoStream work for Instagram Reels or TikTok?",
+      "answer": "Yes! AutoStream supports vertical video formats optimized for Instagram Reels, TikTok, and YouTube Shorts."
+    }
+  ]
+}
